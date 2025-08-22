@@ -1,0 +1,29 @@
+.movie-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .movie-form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .movie-form-row > label {
+    flex: 1;
+  }
+  
+  .movie-form-overview {
+    flex-direction: column;
+  }
+  
+  .movie-form-overview > label {
+    flex: unset;
+  }
+  
+  .movie-form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }

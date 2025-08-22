@@ -1,0 +1,24 @@
+{
+    "data": [
+      {
+        "id": 10328,
+        "title": "Cocoon",
+        "release_date": "2022-01-01",
+        "poster_path": "/path.jpg",
+        "vote_average": 7.5,
+        "genres": ["Comedy", "Family"],
+        "runtime": 90,
+        "overview": "A fun cooking show."
+      },
+      {
+        "id": 11238,
+        "title": "Action Hero",
+        "release_date": "2020-05-10",
+        "poster_path": "/path2.jpg",
+        "vote_average": 8.2,
+        "genres": ["Action"],
+        "runtime": 110,
+        "overview": "An action packed thriller."
+      }
+    ]
+  }
